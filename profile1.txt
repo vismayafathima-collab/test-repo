@@ -1,5 +1,3 @@
 Name:jone
 Email:jone@gmail.com
 phone no:9467824656
-age=67 
-id=897

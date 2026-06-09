@@ -2,4 +2,5 @@ Name:john
 Email:johmn@gmail.com
 phone no:7896054642
 org = jThread
-
+age=98
+id=22

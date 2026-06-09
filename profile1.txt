@@ -2,4 +2,8 @@ Name:jone
 Email:jone@gmail.com
 phone no:9467824656
 org = jThread
+<<<<<<< HEAD
 place=Kochi
+=======
+place=Kollam
+>>>>>>> production
